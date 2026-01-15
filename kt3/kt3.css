@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #F1F5F9;
+    font-size: 15px;
+}
+.Tong {
+    text-align: center;
+    padding: 30px 40px;
+    background-color:#0EA5E9 ;
+    color: #E2E6E9;
+    border-radius: 10px;
+
+}
+.Nav1 {
+    text-align: center;
+    background-color: #E0F2FE;
+    margin: 10px;
+}
+a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+a:hover {
+    background-color: blue;
+    border-radius: 2px;
+    color: #E2E6E9;
+}
+.Tong_2 {
+    padding: 30px 40px;
+    background-color:#FFFFFF ;
+    color:black;
+    border-radius: 15px;
+    margin: 30px ;
+    
+}
+.Tong_3 {
+    padding: 30px 40px;
+    background-color:#ECFEFF;
+    color:black;
+    border-radius: 15px;
+    margin: 30px;
+    border-left: #0EA5E9 solid 5px;
+
+}
+.Ulli {
+    padding: 10px;
+    list-style: none;
+}
+li {
+    list-style: none;
+}
+footer {
+  margin-top: 100px;
+}
+.Tong_4 {
+    padding: 30px 40px;
+    background-color: #0F172A;
+    color:white;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+}
